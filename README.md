@@ -176,3 +176,10 @@ scripts/          staged source mutations for the snapshot demonstration
 orchestration/    Airflow + Cosmos
 .github/workflows/dbt_ci.yml
 ```
+
+---
+
+## Licence
+
+The MIT licence in [LICENSE](LICENSE) covers the code in this repository. The MovieLens data is used under [GroupLens's own terms](https://grouplens.org/datasets/movielens/) and is not covered by it. The repository contains no MovieLens data files; the only seed, `seed_genre_groups.csv`, is a 20-row genre grouping written for this project.
+
